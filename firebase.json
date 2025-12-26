@@ -1,0 +1,42 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "hotel-90001",
+          "appId": "1:754589397534:android:a75d250e83eb5eadc0f40f",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "hotel-90001",
+          "configurations": {
+            "android": "1:754589397534:android:a75d250e83eb5eadc0f40f",
+            "ios": "1:754589397534:ios:a6085f5315abd7c7c0f40f",
+            "macos": "1:754589397534:ios:a6085f5315abd7c7c0f40f",
+            "web": "1:754589397534:web:d2bd3f74ae1ba6fdc0f40f",
+            "windows": "1:754589397534:web:128ea0f40d70faf2c0f40f"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "disallowLegacyRuntimeConfig": true,
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ],
+      "predeploy": [
+        "npm --prefix \"$RESOURCE_DIR\" run lint"
+      ]
+    }
+  ]
+}
